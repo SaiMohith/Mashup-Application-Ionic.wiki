@@ -1,5 +1,8 @@
-The mashup application designed will convert the user's speech to the text and also can speak the text given by the user. The application usage is shown in the following screenshots. 
-
+The mashup application designed on the Ionic Framework will convert the user's speech to the text and also can speak the text given by the user.
+I had designed this application using Speech recognition API and a text to speech API.
+I have also used Gmaps API used to show the current location of the user when tapped a button at the bottom of the page as shown in the screenshots.  
+The application usage is shown in the following screenshots. 
+***Screenshots:***
 ![welcome](https://github.com/SaiMohith/Mashup-Application-Ionic/blob/master/Documentation/Screenshots/welcome.png)
 ![login](https://github.com/SaiMohith/Mashup-Application-Ionic/blob/master/Documentation/Screenshots/login.png)
 ![login1](https://github.com/SaiMohith/Mashup-Application-Ionic/blob/master/Documentation/Screenshots/login1.png)
